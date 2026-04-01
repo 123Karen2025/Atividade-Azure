@@ -1,5 +1,5 @@
+import '/apps/auth/login_cadastro/nomes/nomes_widget.dart';
 import '/flutter_flow/flutter_flow_util.dart';
-import '/login_cadastro/nomes/nomes_widget.dart';
 import '/index.dart';
 import 'nome_integrantes_widget.dart' show NomeIntegrantesWidget;
 import 'package:flutter/material.dart';

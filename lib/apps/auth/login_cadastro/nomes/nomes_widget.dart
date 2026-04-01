@@ -444,7 +444,7 @@ class _NomesWidgetState extends State<NomesWidget> {
                                   ),
                             ),
                             Text(
-                              'RA:',
+                              'RA: 2601304',
                               style: FlutterFlowTheme.of(context)
                                   .bodyMedium
                                   .override(

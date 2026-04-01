@@ -105,24 +105,6 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
               ParamType.String,
             ),
           ),
-        ),
-        FFRoute(
-          name: CadastroCopyWidget.routeName,
-          path: CadastroCopyWidget.routePath,
-          builder: (context, params) => CadastroCopyWidget(
-            paramNome: params.getParam(
-              'paramNome',
-              ParamType.String,
-            ),
-            paranEmail: params.getParam(
-              'paranEmail',
-              ParamType.String,
-            ),
-            paranCelular: params.getParam(
-              'paranCelular',
-              ParamType.int,
-            ),
-          ),
         )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );
